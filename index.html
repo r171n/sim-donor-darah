@@ -1,0 +1,10 @@
+<!DOCTYPE html>
+<html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Donor Darah</title></head>
+<body><p id="p" style="font:16px system-ui;padding:24px">Memuat aplikasi...</p>
+<script>
+(function(){var u='https://script.google.com/macros/s/AKfycbxn9xsgOJLTVQZbKLOoCjF5LywOfoz8sWiCq8-MG28qHTLgI-zoa61pepHKBoTqx4F0pQ/exec',k='hal-publik',s='';
+function tulis(h){document.open();document.write(h);document.close()}
+try{s=localStorage.getItem(k)||''}catch(e){}
+fetch(u,{method:'POST',credentials:'omit',headers:{'Content-Type':'text/plain;charset=utf-8'},body:JSON.stringify({web:'halaman',nama:'publik'})}).then(function(r){return r.json()}).then(function(r){if(!r.html)throw 0;try{localStorage.setItem(k,r.html)}catch(e){}if(!s)tulis(r.html)}).catch(function(){if(!s)document.getElementById('p').textContent='Aplikasi belum bisa dimuat. Periksa jaringan lalu muat ulang halaman ini.'});
+if(s)window.addEventListener('load',function(){tulis(s)})})();
+</script></body></html>
